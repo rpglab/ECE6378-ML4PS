@@ -13,7 +13,7 @@ How can machine learning forecast electricity demand, locate grid faults, and he
 - **Diagnose:** connect circuit models and available measurements to fault identification and location.
 - **Optimize:** use learning models to accelerate grid optimization and represent difficult operating constraints.
 
-[Course homepage](https://rpglab.github.io/resources/ECE6378-ML4PS/) · [Course package on Figshare](https://doi.org/10.6084/m9.figshare.35302207) · [GitHub repository](https://github.com/rpglab/ECE6378-ML4PS) · [YouTube playlist](https://www.youtube.com/playlist?list=PLYdJPK0XddvI) · [References and group resources](REFERENCES.md)
+[Course homepage](https://rpglab.github.io/resources/ECE6378-ML4PS/) · [Full package (Figshare)](https://doi.org/10.6084/m9.figshare.35302207) · [GitHub](https://github.com/rpglab/ECE6378-ML4PS) · [YouTube playlist](https://www.youtube.com/playlist?list=PLYdJPK0XddvI) · [References](REFERENCES.md)
 
 [Materials](#course-materials) · [Lectures and videos](#lecture-outline-and-videos) · [Assignments](#assignments-quizzes-exams-and-project) · [For instructors](#for-instructors) · [Getting started](#getting-started) · [Related courses](#related-open-courses) · [Acknowledgments](#acknowledgments)
 
@@ -121,6 +121,8 @@ ECE 6379 develops in depth the power-flow, unit-commitment, and optimal-power-fl
 
 ## Acknowledgments
 
+This course was developed as part of the instructor's teaching at the University of Houston. This material is based upon work supported in part by the U.S. National Science Foundation (NSF) under CAREER Grant No. 2337598; partial support was also provided by the Gulf Research Program of the National Academies of Sciences, Engineering, and Medicine through an Early-Career Research Fellowship, and by the U.S. Department of Energy's Office of Energy Efficiency and Renewable Energy through the HACEER project.
+
 I gratefully acknowledge three students for their direct contributions to the course:
 
 - **Linhan Fang** contributed to HW1 preparation and testing, HW2/HW4 design and implementation, and HW3 code review and validation feedback; created the Lecture 5 Python demo materials and videos; and helped develop part of the Lecture 19 GNN slides.
@@ -141,7 +143,7 @@ Unless otherwise indicated, original course materials are shared under [Creative
 
 ## Disclaimer
 
-These materials are provided "as is" for educational purposes. The author makes no warranty, express or implied, as to the accuracy, completeness, or usefulness of any information disclosed, including data, code, and results, and assumes no liability or responsibility for any errors or omissions or for any consequences of their use. The materials are not intended to support operational or engineering decisions on real power systems without independent verification. Third-party content is credited to its sources and remains the property of its owners; if you believe any material should be corrected or removed, please contact the author.
+These materials are provided "as is" for educational purposes. The author makes no warranty, express or implied, as to the accuracy, completeness, or usefulness of any information disclosed, including data, code, and results, and assumes no liability or responsibility for any errors or omissions or for any consequences of their use. The materials are not intended to support operational or engineering decisions on real power systems without independent verification. Third-party content is credited to its sources and remains the property of its owners; if you believe any material should be corrected or removed, please contact the author. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author and do not necessarily reflect the views of the National Science Foundation, the U.S. Department of Energy, or the National Academies of Sciences, Engineering, and Medicine.
 
 ## Contact
 

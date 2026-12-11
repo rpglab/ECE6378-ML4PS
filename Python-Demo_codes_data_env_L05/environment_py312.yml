@@ -1,0 +1,35 @@
+name: ML_power_py312
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+
+  # Jupyter kernel + interfaces
+  - ipykernel
+  - jupyterlab
+  - notebook
+
+  # Core stack used by the notebooks
+  - pandas=2.3.3
+  - matplotlib=3.9.2
+  - tensorflow=2.19.1
+  - keras=3.6.0
+  - scipy
+  - h5py
+  - python-tzdata          
+
+  - pip:
+      - numpy==2.0.2
+      - scikit-learn==1.6.1
+      - joblib==1.5.3
+      - threadpoolctl==3.6.0
+      - pandapower==3.2.2
+      - pyomo==6.9.5
+      - deepdiff==8.6.2
+      - orderly-set==5.5.0
+      - geojson==3.2.0
+      - lxml==6.1.3
+      - networkx==3.2.1
+      - ply==3.11
+      - tqdm==4.70.0

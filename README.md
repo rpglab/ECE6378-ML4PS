@@ -23,6 +23,7 @@ The complete course package contains the materials below. Folder names refer to 
 
 | Material | Folder | Contents |
 |---|---|---|
+| Syllabus | `Syllabus/` | Fall 2026 syllabus (Word and PDF): course description, learning outcomes, topics, assessments, grading, and course policies. |
 | Lecture slides | `Lectures/` | All 27 lectures as editable PowerPoint files; PDF copies in `Lectures/PDF_copies/`. |
 | Python demo (Lecture 5) | `Python-Demo_codes_data_env_L05/` | Demo notebooks (Parts 2–4), their data, and the course Conda environment file. |
 | Homework | `Homework/HW1/` to `HW4/` | For each assignment: instructions (Word and PDF) and a ZIP file with the notebooks and data. |

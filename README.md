@@ -126,7 +126,7 @@ This course was developed as part of the instructor's teaching at the University
 I gratefully acknowledge three students for their direct contributions to the course:
 
 - Linhan Fang contributed to HW1 preparation and testing, HW2/HW4 design and implementation, and HW3 code review and validation feedback; created the Lecture 5 Python demo materials and videos; and helped develop part of the Lecture 19 GNN slides.
-- Fan Jiang helped design and implement HW3, including PSCAD simulations, data preparation, and code development; contributed to part of the Lecture 15 fault location slides; and supported the PSCAD module for HW4.
+- Fan Jiang helped design and implement HW3, including PSCAD simulations, data preparation, and code development; contributed to part of the slides for Lectures 15 and 22; and supported the PSCAD module for HW4.
 - Haoxiang Wan helped co-design Lectures 26–27 on kNN, decision trees, random forests, boosting, XGBoost, and ensemble methods.
 
 I also thank Ann Mary Toms, Arun Venkatesh Ramesh, Cunzhi Zhao, Elias Raffoul, Hassan Zahid Butt, Jesus Silva-Rodriguez, Jin Lu, Jonathan Yang, Mingjian Tuo, Oluwafolajimi Samuel Bolusteve, Qiushi Wang, Rida Fatima, Thuan Pham, and Vasudharini Sridharan, whose research papers and other materials, including slides, research presentations, and thesis/defense presentations, have informed this course.
@@ -149,4 +149,6 @@ These materials are provided "as is" for educational purposes. The author makes 
 
 **Xingpeng Li**  
 Department of Electrical and Computer Engineering, University of Houston  
-[xli83@central.uh.edu](mailto:xli83@central.uh.edu) · [RPG Lab](https://rpglab.github.io/)
+[xli83@central.uh.edu](mailto:xli83@central.uh.edu)
+
+For current contact information, please see the [RPG Lab website](https://rpglab.github.io/).

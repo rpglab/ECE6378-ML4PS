@@ -96,7 +96,7 @@ Paper links lead to the corresponding RPG Lab page where available, followed by 
 
 [45] Xingpeng Li, “Reliability enhancements for real-time operations of electric power systems,” Doctoral dissertation, Arizona State University, 2017. [Dissertation](https://rpglab.github.io/pdfs/team/2017-XLi-Dissertation.pdf)
 
-[46] Oluwafolajimi Samuel Bolusteve, Linhan Fang, and Xingpeng Li, “Net Load Forecasting with Renewable Capacity Features: A Comparison of Direct and Indirect Neural Network Methods,” arXiv:2604.17012, 2026. [Paper](https://rpglab.github.io/papers/Samuel-Linhan-NetLoad-forecast/)
+[46] Oluwafolajimi Samuel Bolusteve, Linhan Fang, and Xingpeng Li, “Net Load Forecasting with Renewable Capacity Features: A Comparison of Direct and Indirect Neural Network Methods,” in *IEEE Texas Power and Energy Conference*, College Station, TX, USA, Feb. 2027; arXiv:2604.17012. [Paper](https://rpglab.github.io/papers/Samuel-Linhan-NetLoad-forecast/)
 
 [47] Linhan Fang, Fan Jiang, and Xingpeng Li, “Graph Neural Network Prediction of Frequency Nadir and RoCoF Under Topology Variations,” arXiv:2611.17757, Nov. 2026. [Paper](https://rpglab.github.io/papers/Linhan-GNN-Freq-Dynamics/)
 

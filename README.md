@@ -126,7 +126,7 @@ This course was developed as part of the instructor's teaching at the University
 
 I gratefully acknowledge three students for their direct contributions to the course:
 
-- Linhan Fang contributed to HW1 preparation and testing, HW2/HW4 design and implementation, and HW3 code review and validation feedback; created the Lecture 5 Python demo materials and videos; and helped develop part of the Lecture 19 GNN slides.
+- Linhan Fang contributed to HW1 preparation and testing, HW2/HW4 design and implementation, and HW3 code review and validation feedback; created the Lecture 5 Python demo materials and videos; and helped develop part of the slides for Lectures 11 and 19.
 - Fan Jiang helped design and implement HW3, including PSCAD simulations, data preparation, and code development; contributed to part of the slides for Lectures 15 and 22; and supported the PSCAD module for HW4.
 - Haoxiang Wan helped co-design Lectures 26–27 on kNN, decision trees, random forests, boosting, XGBoost, and ensemble methods.
 
